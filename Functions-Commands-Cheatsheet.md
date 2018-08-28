@@ -1,4 +1,3 @@
-# Functions Commands Cheatsheet
 
 | | Triggers  | Routes (Deprecated) |
 | :--- | :--- | :--- |
