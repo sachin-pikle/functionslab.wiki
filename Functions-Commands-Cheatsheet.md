@@ -68,10 +68,10 @@
 | :--- | :--- |
 | List Routes  | `fn list routes workshop-<NNN>-app`  |
 | Inspect Routes  | `fn inspect routes workshop-<NNN>-app /node-r-fn`  |
-| Invoke Function  | `fn -v call <your-username>-app /node-r-fn`  |
+| Invoke Function  | `fn -v call workshop-<NNN>-app /node-r-fn`  |
 
 ## [Deprecated] Delete (Route) 
 
 | Task  | Command  |
 | :--- | :--- |
-| Delete Route | `fn delete route <your-username>-app /node-r-fn`  |
+| Delete Route | `fn delete route workshop-<NNN>-app /node-r-fn`  |
