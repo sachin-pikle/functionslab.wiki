@@ -42,7 +42,7 @@
 | Invoke Function  | `fn -v invoke workshop<NNN>-app node-fn`  |
 |   | `{"message":"Failed to pull image 'iad.ocir.io/oracle-serverless-devrel/workshop-<NNN>/node-fn:0.0.1': unknown: Anonymous users are only allowed read access on public repos"}`  |
 |   | `Fn: Error calling function: status 500`  |
-| Make Docker Repo Public  | On the OCIR console, mark your repo (created by Fn deploy) as public: `iad.ocir.io/oracle-serverless-devrel/workshop-<NNN>/node-fn:0.0.1`  |
+| Make Docker Repo Public  | On the OCIR console, mark your repo (created by Fn deploy) as public: `iad.ocir.io/oracle-serverless-devrel/workshop-<NNN>/node-fn`  |
 |   | Invoke the function again and it will work!  |
 
 
