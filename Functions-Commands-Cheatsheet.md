@@ -12,6 +12,7 @@
 | Create App  | `fn create app ws-<NNN>-app --annotation oracle.com/oci/subnetIds='["<replace-with-public-subnet-ocid>"]' --syslog-url tcp://<your-papertrail-syslog-endpoint>` |
 | List Apps  | `fn list apps`  |
 | Inspect Apps  | `fn inspect app ws-<NNN>-app`  |
+| Update App  | `fn update app ws-<NNN>-app --syslog-url tcp://<your-new-papertrail-syslog-endpoint>`  |
 
 ## Function with Triggers
 
