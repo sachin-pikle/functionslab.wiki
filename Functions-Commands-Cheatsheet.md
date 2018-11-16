@@ -4,6 +4,7 @@
 | :--- | :--- |
 | List Context  | `fn ls context` |
 | Use Context  | `fn use context workshop` |
+| Inspect Context  | `fn inspect context workshop` |
 
 ## Apps
 
