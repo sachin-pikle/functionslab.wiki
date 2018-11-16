@@ -19,7 +19,7 @@
 
 | Task  | Command  |
 | :--- | :--- |
-| Create Function  | `fn init --runtime node --trigger http node-fn`  |
+| Generate Function Boilerplate  | `fn init --runtime node --trigger http node-fn`  |
 
 ## Deploy App/Function
 
