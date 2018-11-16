@@ -9,7 +9,7 @@
 
 | Task  | Command  |
 | :--- | :--- |
-| Create App  | `fn create app ws-<NNN>-app --annotation oracle.com/oci/subnetIds='["public-subnet-ocid"]'` |
+| Create App  | `fn create app ws-<NNN>-app --annotation oracle.com/oci/subnetIds='["<replace-with-public-subnet-ocid>"]'` |
 | List Apps  | `fn list apps`  |
 | Inspect Apps  | `fn inspect app ws-<NNN>-app`  |
 
