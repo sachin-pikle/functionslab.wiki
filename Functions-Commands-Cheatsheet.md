@@ -9,9 +9,9 @@
 
 | Task  | Command  |
 | :--- | :--- |
-| Create App  | `fn create app workshop-<NNN>-app --annotation oracle.com/oci/subnetIds='["ocid1.subnet.oc1.iad.aaaaaaaah2hbng6hb4lvnaqfmenqlejmp677vojolwcablnp4rjbikgrn5ja"]'` |
+| Create App  | `fn create app ws-<NNN>-app --annotation oracle.com/oci/subnetIds='["public-subnet-ocid"]'` |
 | List Apps  | `fn list apps`  |
-| Inspect Apps  | `fn inspect app workshop-<NNN>-app`  |
+| Inspect Apps  | `fn inspect app ws-<NNN>-app`  |
 
 ## Function with Triggers
 
@@ -30,8 +30,8 @@
 |   | `password: <your-auth-token>`  |
 |   | Note: Ensure you are logged in to OCIR before running `fn deploy`  |
 |   | Note: Ensure you are NOT be on VPN and do NOT have proxy servers while running `fn deploy`  |
-| Deploy App/Fn  | `fn -v deploy --app workshop-<NNN>-app --no-bump`  |
-|   | Note: Redeploy currently fails as UpdateTrigger fails. If you get this error, delete the trigger and deploy the app again  |
+| Deploy App/Fn  | `fn -v deploy --app ws-<NNN>-app --no-bump --no-cache`  |
+
 
 ## Triggers (List, Inspect, Invoke) 
 
