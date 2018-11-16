@@ -45,13 +45,12 @@
 | Update Function  | `fn update fn ws-<NNN>-app node-fn --timeout 120 --memory 256`  |
 
 
-## Triggers (List, Inspect, Invoke) 
+## Triggers (List, Inspect) 
 
 | Task  | Command  |
 | :--- | :--- |
 | List Triggers | `fn list triggers ws-<NNN>-app`  |
 | Inspect Trigger  | `fn inspect trigger ws-<NNN>-app node-fn node-fn-trigger`  |
-| Invoke Function  | `fn invoke ws-<NNN>-app node-fn --display-call-id`  |
 
 
 ## Delete (Trigger, Function, App) 
