@@ -15,11 +15,12 @@
 | Inspect Apps  | `fn inspect app ws-<NNN>-app`  |
 | Update App  | `fn update app ws-<NNN>-app --syslog-url tcp://<your-new-papertrail-syslog-endpoint>`  |
 
-## Function Boilerplate with Triggers
+## Create Boilerplate Function
 
 | Task  | Command  |
 | :--- | :--- |
-| Generate Function Boilerplate  | `fn init --runtime node --trigger http node-fn`  |
+| Function without Trigger  | `fn init --runtime node node-fn`  |
+| Function with HTTP Trigger  | `fn init --runtime node --trigger http node-fn`  |
 
 ## Deploy App/Function
 
