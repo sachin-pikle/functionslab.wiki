@@ -15,7 +15,7 @@
 | Inspect Apps  | `fn inspect app ws-<NNN>-app`  |
 | Update App  | `fn update app ws-<NNN>-app --syslog-url tcp://<your-new-papertrail-syslog-endpoint>`  |
 
-## Function with Triggers
+## Function Boilerplate with Triggers
 
 | Task  | Command  |
 | :--- | :--- |
@@ -35,12 +35,22 @@
 | Deploy App/Fn  | `fn -v deploy --app ws-<NNN>-app --no-bump --no-cache`  |
 
 
+## Functions (List, Inspect, Invoke, Update) 
+
+| Task  | Command  |
+| :--- | :--- |
+| List Functions | `fn list functions ws-<NNN>-app`  |
+| Inspect Function  | `fn inspect function ws-<NNN>-app node-fn`  |
+| Invoke Function  | `fn invoke ws-<NNN>-app node-fn --display-call-id`  |
+| Update Function  | `fn update fn ws-<NNN>-app node-fn --timeout 120 --memory 256`  |
+
+
 ## Triggers (List, Inspect, Invoke) 
 
 | Task  | Command  |
 | :--- | :--- |
 | List Triggers | `fn list triggers ws-<NNN>-app`  |
-| Inspect Triggers  | `fn inspect trigger ws-<NNN>-app node-fn node-fn-trigger`  |
+| Inspect Trigger  | `fn inspect trigger ws-<NNN>-app node-fn node-fn-trigger`  |
 | Invoke Function  | `fn invoke ws-<NNN>-app node-fn --display-call-id`  |
 
 
