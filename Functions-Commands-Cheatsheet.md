@@ -20,7 +20,6 @@
 | Task  | Command  |
 | :--- | :--- |
 | Function without Trigger  | `fn init --runtime node node-fn`  |
-| Function with HTTP Trigger  | `fn init --runtime node --trigger http node-fn`  |
 
 ## Deploy App/Function
 
@@ -46,18 +45,9 @@
 | Update Function  | `fn update fn ws<NNN>app node-fn --timeout 120 --memory 256`  |
 
 
-## Triggers (List, Inspect) 
+## Delete (Function, App) 
 
 | Task  | Command  |
 | :--- | :--- |
-| List Triggers | `fn list triggers ws<NNN>app`  |
-| Inspect Trigger  | `fn inspect trigger ws<NNN>app node-fn node-fn-trigger`  |
-
-
-## Delete (Trigger, Function, App) 
-
-| Task  | Command  |
-| :--- | :--- |
-| Delete Trigger | `fn delete trigger ws<NNN>app node-fn node-fn-trigger`  |
 | Delete Function | `fn delete function ws<NNN>app node-fn`  |
 | Delete App | `fn delete app ws<NNN>app`  |
