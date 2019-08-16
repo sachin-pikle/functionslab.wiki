@@ -19,7 +19,7 @@
 
 | Task  | Command  |
 | :--- | :--- |
-| Function without Trigger  | `fn init --runtime node node-fn`  |
+| Function (with invoke endpoint)  | `fn init --runtime node node-fn`  |
 
 ## Deploy App/Function
 
@@ -29,7 +29,7 @@
 |   | Make a note of the Auth token, you won't see it again on the OCI console  |
 | Docker Login  | `docker login phx.ocir.io`  |
 |   | `username: <tenancy-namespace>/<username>`  |
-|   | `username: <tenancy-namespace>/oracleidentitycloudservice/<username>`  |
+| For IDCS federated tenancies:  | `username: <tenancy-namespace>/oracleidentitycloudservice/<username>`  |
 |   | `password: <your-auth-token>`  |
 |   | Note: Ensure you are logged in to OCIR before running `fn deploy`  |
 |   | Note: Ensure you are NOT be on VPN and do NOT have proxy servers while running `fn deploy`  |
