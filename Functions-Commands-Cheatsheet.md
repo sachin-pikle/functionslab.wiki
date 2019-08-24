@@ -33,7 +33,7 @@
 |   | `password: <your-auth-token>`  |
 |   | Note: Ensure you are logged in to OCIR before running `fn deploy`  |
 |   | Note: Ensure you are NOT be on VPN and do NOT have proxy servers while running `fn deploy`  |
-| Deploy App/Fn  | `fn -v deploy --app ws<NNN>app --no-bump --no-cache`  |
+| Deploy App/Fn  | `fn -v deploy --app ws<NNN>app --no-cache`  |
 
 
 ## Functions (List, Inspect, Invoke, Update) 
